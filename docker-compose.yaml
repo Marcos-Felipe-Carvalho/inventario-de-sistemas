@@ -1,0 +1,13 @@
+mysql:
+  image: mysql:latest
+  ports:
+    - "3306:3306"
+  expose:
+    - "3306"
+  environment:
+    MYSQL_USER: root
+    MYSQL_PASSWORD: root
+    MYSQL_DATABASE: inventario
+    MYSQL_ROOT_PASSWORD: root
+  volumes:
+    - "./conf.d:/etc/mysql/conf.d"
